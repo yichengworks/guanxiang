@@ -121,17 +121,12 @@
 当然，即使没有赞助，如果你觉得这款软件还不错，愿意将它分享给身边同样研习命理的朋友，我也会非常开心。
 <p align="center">
   <img src="assets/wechat.jpg" width="220" alt="微信赞助">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/alipay.jpg" width="147" alt="支付宝赞助">
 </p>
 
 <p align="center">
-  <sub>微信扫码赞助 · 金额随意</sub>
-</p>
-<p align="center">
-  <img src="assets/alipay.jpg" width="220" alt="支付宝赞助">
-</p>
-
-<p align="center">
-  <sub>支付宝扫码赞助 · 金额随意</sub>
+  <sub>微信 / 支付宝扫码赞助 · 金额随意</sub>
 </p>
 ## 特别说明
 

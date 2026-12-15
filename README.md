@@ -2,7 +2,7 @@
 <h1 align="center">观象排盘 · GuanXiang</h1>
 <p align="center"><strong>一款简洁、轻量、美观的八字排盘软件。</strong></p>
 <p align="center"><code>Windows x64</code>　<code>V0.5.29</code>　<code>离线运行</code>　<code>免安装</code></p>
-<p align="center"><a href="https://github.com/lovecamille24/guanxiang/releases/download/v0.5.29/Guanxiang-0.5.29.zip"><strong>下载 Windows 版 ↓</strong></a>　·　<a href="#软件预览">软件预览</a>　·　<a href="#支持作者">支持作者</a></p>
+<p align="center"><a href="https://github.com/yichengworks/guanxiang/releases/download/v0.5.29/Guanxiang-0.5.29.zip"><strong>下载 Windows 版 ↓</strong></a>　·　<a href="#软件预览">软件预览</a>　·　<a href="#支持作者">支持作者</a></p>
 
 ## 写在前面
 
@@ -83,7 +83,7 @@
 
 ## 下载与使用
 
-**[下载观象排盘 V0.5.29 · Windows x64](https://github.com/lovecamille24/guanxiang/releases/download/v0.5.29/Guanxiang-0.5.29.zip)**
+**[下载观象排盘 V0.5.29 · Windows x64](https://github.com/yichengworks/guanxiang/releases/download/v0.5.29/Guanxiang-0.5.29.zip)**
 
 下载压缩包后解压，双击 `Guanxiang.exe` 即可运行。
 

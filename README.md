@@ -1,8 +1,9 @@
 <p align="center"><img src="assets/logo.png" alt="观象排盘" width="92"></p>
 <h1 align="center">观象排盘 · GuanXiang</h1>
 <p align="center"><strong>一款简洁、轻量、美观的八字排盘软件。</strong></p>
-<p align="center"><code>Windows x64</code>　<code>V0.5.29</code>　<code>离线运行</code>　<code>免安装</code></p>
-<p align="center"><a href="https://github.com/yichengworks/guanxiang/releases/download/v0.5.29/Guanxiang-0.5.29.zip"><strong>下载 Windows 版 ↓</strong></a>　·　<a href="#软件预览">软件预览</a>　·　<a href="#支持作者">支持作者</a></p>
+<p align="center">由忆诚负责产品设计与命理规则校订，由GPT-6.3 Astra包揽技术工作。</p>
+<p align="center"><code>Windows x64</code>　<code>V0.6.18</code>　<code>离线运行</code>　<code>免安装</code></p>
+<p align="center"><a href="https://github.com/yichengworks/guanxiang/releases/download/v0.6.18/Guanxiang-0.6.18.zip"><strong>下载 Windows 版 ↓</strong></a>　·　<a href="#软件预览">软件预览</a>　·　<a href="#支持作者">支持作者</a></p>
 
 ## 写在前面
 
@@ -57,7 +58,9 @@
 
 ### 排盘功能
 
-- 阳历、农历双历法输入
+- 支持阳历、农历与四柱三种输入方式
+- 逐字选择天干地支，或直接粘贴八字，反查可能的出生日期与时段
+- 根据五虎遁、五鼠遁等规则，将不符合条件的选项置灰
 - 出生地区选择与真太阳时换算
 - 即时排盘
 - 大运、流年、流月联动
@@ -72,10 +75,18 @@
 - 神煞及其起查依据
 - 岁建十二神
 
+### 命例管理
+
+- 排盘时可选择将当前命盘保存到本地命例库
+- 按姓名或笔记内容搜索命例，支持分组、收藏与排序
+- 选中命例即可预览四柱、编辑资料、记录纯文本笔记
+- 误删的命例可从回收站恢复
+- 自定义数据存储目录，支持备份命例与读取备份
+
 ### 使用体验
 
 - 深色与银灰双主题
-- 标准与加粗字体切换
+- 细体与粗体切换
 - 信息悬停查阅与固定
 - 平滑的交互过渡动画
 - 软件窗口置顶
@@ -83,9 +94,9 @@
 
 ## 下载与使用
 
-**[下载观象排盘 V0.5.29 · Windows x64](https://github.com/yichengworks/guanxiang/releases/download/v0.5.29/Guanxiang-0.5.29.zip)**
+**[下载观象排盘 V0.6.18 · Windows x64](https://github.com/yichengworks/guanxiang/releases/download/v0.6.18/Guanxiang-0.6.18.zip)**
 
-下载压缩包后解压，双击 `Guanxiang.exe` 即可运行。
+下载 `Guanxiang-0.6.18.zip` 后解压，双击 `Guanxiang.exe` 即可运行。
 
 ## 关于收费
 

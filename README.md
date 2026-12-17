@@ -1,8 +1,13 @@
 <p align="center"><img src="assets/logo.png" alt="观象排盘" width="92"></p>
 <h1 align="center">观象排盘 · GuanXiang</h1>
 <p align="center"><strong>一款简洁、轻量、美观的八字排盘软件。</strong></p>
-<p align="center"><code>Windows x64</code>　<code>V0.5.29</code>　<code>离线运行</code>　<code>免安装</code></p>
-<p align="center"><a href="https://github.com/yichengworks/guanxiang/releases/download/v0.5.29/Guanxiang-0.5.29.zip"><strong>下载 Windows 版 ↓</strong></a>　·　<a href="#软件预览">软件预览</a>　·　<a href="#支持作者">支持作者</a></p>
+<p align="center">由忆诚负责产品设计与命理规则校订，由GPT-6.3 Astra包揽技术工作。</p>
+<p align="center">
+  <a href="https://github.com/yichengworks/guanxiang/releases/latest"><img alt="最新正式版" src="https://img.shields.io/github/v/release/yichengworks/guanxiang?label=%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88&amp;color=ff8975&amp;labelColor=30343b"></a>
+  <a href="https://github.com/yichengworks/guanxiang/releases"><img alt="累计下载" src="https://img.shields.io/github/downloads/yichengworks/guanxiang/total?label=%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD&amp;color=56bcab&amp;labelColor=30343b"></a>
+</p>
+<p align="center"><code>Windows x64</code>　<code>离线运行</code>　<code>免安装</code></p>
+<p align="center"><a href="https://github.com/yichengworks/guanxiang/releases/latest"><strong>下载 Windows 版</strong></a>　·　<a href="#软件预览">软件预览</a>　·　<a href="#支持作者">支持作者</a></p>
 
 ## 写在前面
 
@@ -57,7 +62,9 @@
 
 ### 排盘功能
 
-- 阳历、农历双历法输入
+- 支持阳历、农历与四柱三种输入方式
+- 逐字选择天干地支，或直接粘贴八字，反查可能的出生日期与时段
+- 根据五虎遁、五鼠遁等规则，将不符合条件的选项置灰
 - 出生地区选择与真太阳时换算
 - 即时排盘
 - 大运、流年、流月联动
@@ -69,13 +76,33 @@
 - 藏干及藏干十神
 - 十二长生与自坐十二长生
 - 旬空与纳音
-- 神煞及其起查依据
+- 神煞及其起查依据，支持悬停查阅、点击固定
+- 虚岁、起运时间、大运顺逆及起运规则
+- 出生时刻距前后两个节气的时长
 - 岁建十二神
+
+### 干支关系可视化
+
+点击命盘下方的「研究干支关系」，即可查看原局中的全部关系。想了解某一年的变化，可以依次加入大运和流年，观察新出现的连线。
+
+- **地支**　六冲、六合、三合、三会
+- **天干**　五合、相冲
+- **交互**　按关系类型筛选，悬停查看关联干支，点击干支或右侧条目固定高亮，也可以重播连线动画
+
+仅展示完整组合，不判断是否合化。
+
+### 命例管理
+
+- 排盘时可选择将当前命盘保存到本地命例库
+- 按姓名或笔记内容搜索命例，支持分组、收藏与排序
+- 选中命例即可预览四柱、编辑资料、记录纯文本笔记
+- 误删的命例可从回收站恢复
+- 自定义数据存储目录，支持备份命例与读取备份
 
 ### 使用体验
 
 - 深色与银灰双主题
-- 标准与加粗字体切换
+- 细体与粗体切换
 - 信息悬停查阅与固定
 - 平滑的交互过渡动画
 - 软件窗口置顶
@@ -83,9 +110,12 @@
 
 ## 下载与使用
 
-**[下载观象排盘 V0.5.29 · Windows x64](https://github.com/yichengworks/guanxiang/releases/download/v0.5.29/Guanxiang-0.5.29.zip)**
+**[前往最新正式版 · Windows x64](https://github.com/yichengworks/guanxiang/releases/latest)**
 
-下载压缩包后解压，双击 `Guanxiang.exe` 即可运行。
+1. 在发布页下方的 **Assets** 中下载 `Guanxiang-版本号.zip`。GitHub 自动生成的两个 `Source code` 压缩包不含客户端。
+2. 解压到本地文件夹，双击 `Guanxiang.exe` 即可运行。
+
+已有命例的用户，建议更新前先在命例库中备份数据。
 
 ## 关于收费
 
@@ -116,10 +146,18 @@
 
 你的支持，是对我在这款软件上所投入的时间与心思的一份认可，也是我继续打磨它的动力。
 
-赞助完全自愿，金额随意。有赞助意愿的朋友可以通过上方微信联系我，添加时请备注「观象排盘赞助」。
+赞助完全自愿，金额随意。
 
 当然，即使没有赞助，如果你觉得这款软件还不错，愿意将它分享给身边同样研习命理的朋友，我也会非常开心。
+<p align="center">
+  <img src="assets/wechat.jpg" width="220" alt="微信赞助">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/alipay.jpg" width="147" alt="支付宝赞助">
+</p>
 
+<p align="center">
+  <sub>微信 / 支付宝扫码赞助 · 金额随意</sub>
+</p>
 ## 特别说明
 
 本软件仅供传统文化研究与学习交流使用。

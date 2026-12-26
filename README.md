@@ -6,8 +6,25 @@
   <a href="https://github.com/yichengworks/guanxiang/releases/latest"><img alt="最新正式版" src="https://img.shields.io/github/v/release/yichengworks/guanxiang?label=%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88&amp;color=ff8975&amp;labelColor=30343b"></a>
   <a href="https://github.com/yichengworks/guanxiang/releases"><img alt="累计下载" src="https://img.shields.io/github/downloads/yichengworks/guanxiang/total?label=%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD&amp;color=56bcab&amp;labelColor=30343b"></a>
 </p>
-<p align="center"><code>Windows x64</code>　<code>离线运行</code>　<code>免安装</code></p>
-<p align="center"><a href="https://github.com/yichengworks/guanxiang/releases/latest"><strong>下载 Windows 版</strong></a>　·　<a href="#软件预览">软件预览</a>　·　<a href="#支持作者">支持作者</a></p>
+<p align="center"><code>网页版 · 电脑 / 手机</code>　<code>Windows x64 · 离线免安装</code></p>
+<p align="center"><a href="https://guanxiang-web.pages.dev/chart"><strong>在线排盘</strong></a>　·　<a href="https://github.com/yichengworks/guanxiang/releases/latest"><strong>下载 Windows 版</strong></a>　·　<a href="#软件预览">软件预览</a>　·　<a href="#支持作者">支持作者</a></p>
+
+## 观象排盘网页版
+
+现在，手机上也能用观象排盘了。电脑和手机共用一个网址，打开浏览器就能排盘，无需安装或注册。
+
+**[直接开始排盘](https://guanxiang-web.pages.dev/chart)**　·　[访问观象排盘首页](https://guanxiang-web.pages.dev/)
+
+打开「出生信息」，可以按阳历、农历输入日期，也可以粘贴八字反查出生时间。选好时分和出生地后，就可以查看命盘。想看看某一年的干支关系，选中大运和流年，再打开「研究干支关系」即可。
+
+网页版的命例保存在当前设备的浏览器里。换手机、换浏览器或清除网站数据前，请先备份命例。电脑与手机之间不会自动同步。
+
+## Windows 0.8.1 更新
+
+- 选择出生时间时，可以在滚动列表和钟表之间切换。鼠标滚轮也能调整小时和分钟。
+- 出生地改为三列，每页从 16 个地区增加到 24 个，长列表翻页更少。
+- 「快速定位到今年」和「研究干支关系」采用统一配色，前者的文字始终加粗。
+- 调整深色主题，减少选择时间时重复进行的农历和真太阳时计算。
 
 ## 写在前面
 
@@ -41,7 +58,7 @@
 - **美观**　重视字体、配色、排版与交互细节。
 - **流畅**　我在这款软件的过渡动画上花费了相当多的时间。从鼠标悬停时的渐入渐出，到页面切换时的自然衔接，甚至是一个按钮中文字的消散与浮现，都经过了反复调整。在追求视觉流畅的同时，我也尽可能地优化了动画带来的性能开销，希望这些细节能够让每一次操作都变得自然、舒适。
 - **轻量**　尽可能降低软件体积与运行资源占用。
-- **纯粹**　无广告，无需注册，无需联网。
+- **纯粹**　无广告，无需注册。Windows 版支持离线使用。
 - **隐私**　出生信息与排盘计算均在本地处理。
 
 我希望它是一款打开就能用、用起来舒服、长期使用也不会感到厌烦的软件。
@@ -58,7 +75,7 @@
 
 ![观象排盘银灰模式](assets/silver.png)
 
-## 功能介绍
+## Windows 版功能介绍
 
 ### 排盘功能
 
@@ -94,7 +111,7 @@
 ### 命例管理
 
 - 排盘时可选择将当前命盘保存到本地命例库
-- 按姓名或笔记内容搜索命例，支持分组、收藏与排序
+- 按姓名或笔记内容搜索命例，支持分组与收藏
 - 选中命例即可预览四柱、编辑资料、记录纯文本笔记
 - 误删的命例可从回收站恢复
 - 自定义数据存储目录，支持备份命例与读取备份
@@ -102,17 +119,17 @@
 ### 使用体验
 
 - 深色与银灰双主题
-- 细体与粗体切换
+- 标准与加粗切换
 - 信息悬停查阅与固定
 - 平滑的交互过渡动画
 - 软件窗口置顶
 - 单文件运行，无需安装
 
-## 下载与使用
+## Windows 版下载与使用
 
 **[前往最新正式版 · Windows x64](https://github.com/yichengworks/guanxiang/releases/latest)**
 
-1. 在发布页下方的 **Assets** 中下载 `Guanxiang-版本号.zip`。GitHub 自动生成的两个 `Source code` 压缩包不含客户端。
+1. 在发布页下方的 **Assets** 中下载 `Guanxiang-0.8.1-Windows-x64.zip`。GitHub 自动生成的两个 `Source code` 压缩包不含客户端。
 2. 解压到本地文件夹，双击 `Guanxiang.exe` 即可运行。
 
 已有命例的用户，建议更新前先在命例库中备份数据。

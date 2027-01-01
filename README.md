@@ -1,5 +1,6 @@
-<p align="center"><img src="assets/logo-warm.png" alt="观象排盘" width="92"></p>
+<p align="center"><a href="https://guanxiang-web.pages.dev/"><img src="assets/logo-warm.png" alt="观象排盘官网" width="92"></a></p>
 <h1 align="center">观象排盘 · GuanXiang</h1>
+<p align="center"><strong><a href="https://guanxiang-web.pages.dev/">观象排盘官网 · guanxiang-web.pages.dev</a></strong></p>
 <p align="center"><strong>一款简洁、轻量、美观的八字排盘软件。</strong></p>
 <p align="center">由忆诚负责产品设计与命理规则校订，由GPT-6.3 Astra包揽技术工作。</p>
 <p align="center">
@@ -7,7 +8,7 @@
   <a href="https://github.com/yichengworks/guanxiang/releases"><img alt="累计下载" src="https://img.shields.io/github/downloads/yichengworks/guanxiang/total?label=%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD&amp;color=aec3df&amp;labelColor=30343b"></a>
 </p>
 <p align="center"><code>网页版 · 电脑 / 手机</code>　<code>Windows x64 · 离线免安装</code></p>
-<p align="center"><a href="https://guanxiang-web.pages.dev/chart"><strong>在线排盘</strong></a>　·　<a href="https://github.com/yichengworks/guanxiang/releases/latest"><strong>下载 Windows 版</strong></a>　·　<a href="#网页版高级排盘进展">高级排盘进展</a>　·　<a href="#软件预览">软件预览</a>　·　<a href="#支持作者">支持作者</a></p>
+<p align="center"><a href="https://guanxiang-web.pages.dev/chart"><strong>免费在线排盘</strong></a>　·　<a href="https://github.com/yichengworks/guanxiang/releases/latest"><strong>下载 Windows 版</strong></a>　·　<a href="#网页版高级排盘进展">高级排盘进展</a>　·　<a href="#软件预览">软件预览</a>　·　<a href="#支持作者">支持作者</a></p>
 
 ## 观象排盘网页版
 

@@ -7,7 +7,7 @@
   <a href="https://github.com/yichengworks/guanxiang/releases"><img alt="累计下载" src="https://img.shields.io/github/downloads/yichengworks/guanxiang/total?label=%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD&amp;color=56bcab&amp;labelColor=30343b"></a>
 </p>
 <p align="center"><code>网页版 · 电脑 / 手机</code>　<code>Windows x64 · 离线免安装</code></p>
-<p align="center"><a href="https://guanxiang-web.pages.dev/chart"><strong>在线排盘</strong></a>　·　<a href="https://github.com/yichengworks/guanxiang/releases/latest"><strong>下载 Windows 版</strong></a>　·　<a href="#软件预览">软件预览</a>　·　<a href="#支持作者">支持作者</a></p>
+<p align="center"><a href="https://guanxiang-web.pages.dev/chart"><strong>在线排盘</strong></a>　·　<a href="https://github.com/yichengworks/guanxiang/releases/latest"><strong>下载 Windows 版</strong></a>　·　<a href="#网页版高级排盘进展">高级排盘进展</a>　·　<a href="#软件预览">软件预览</a>　·　<a href="#支持作者">支持作者</a></p>
 
 ## 观象排盘网页版
 
@@ -16,6 +16,30 @@
 **[开始排盘](https://guanxiang-web.pages.dev/chart)**　·　[访问网页版首页](https://guanxiang-web.pages.dev/)
 
 命例保存在当前浏览器中，设备之间不会自动同步。换设备或清除网站数据前，请先备份。
+
+## 网页版高级排盘进展
+
+**首批三项功能已进入小范围内测，电脑和手机均可使用，暂未向公众开放。** [标准排盘](https://guanxiang-web.pages.dev/chart)将永久免费，现有功能全部保留。
+
+一个变化从哪里来？换一步大运、换一个流年，它还在不在？现在可以在同一张命盘上切换「原局」「原局＋大运」「原局＋大运＋流年」，对照查看变化和来源。
+
+| 功能 | 可以看到什么 |
+| --- | --- |
+| **虚邀夹拱** | 暗字按原局、大运、流年分层排列。沿着连线可以找到相关干支，悬停时其余干支会变暗。 |
+| **奇格异格** | 已整理并复核 25 个格局。命盘上用箭头标出关联位置，部分格局附有《兰台妙选》原文，方便对照研读。 |
+| **纳音变化** | 用箭头展示纳音变化的起点和去向。多处出现相同结果时，合并展示并分别标注来源。 |
+
+### 高级排盘 · 手机网页预览
+
+| 虚邀夹拱 | 奇格异格 | 纳音变化 |
+| :---: | :---: | :---: |
+| ![虚邀夹拱示例，天干上方显示在天成象，地支下方分层显示暗字](assets/beta-branches.png) | ![奇格异格示例，两个箭头共用起点，结果下方标有大运和流年](assets/beta-patterns.png) | ![纳音变化示例，箭头两侧列出纳音名称和来源柱](assets/beta-nayin.png) |
+
+以上为开发期间的示例命盘，点击图片可查看大图。中图的「属相变化」现已更名为「奇格异格」。
+
+接下来会继续核对命例，完善提示文字和手机端的显示细节。高级排盘正式开放的时间及使用方式将另行公布。
+
+**数据说明**　网页版标准排盘在浏览器本地计算。使用高级功能时，浏览器会将计算所需的干支及显示范围编号发送至服务器。命例库仍保存在当前浏览器中。
 
 ## 软件预览
 
@@ -52,7 +76,7 @@
 
 从字体、配色到按钮的位置，我反复推敲了许多细节。看到脑海中的想法一个个变成可以亲手操作的界面，至今仍然让我着迷。
 
-**大道至简。** 我希望观象排盘打开就能用，查阅时一目了然，长期使用也觉得舒服。它没有广告，无需注册，出生信息与排盘计算都在本地处理。
+**大道至简。** 我希望观象排盘打开就能用，查阅时一目了然，长期使用也觉得舒服。标准排盘没有广告，无需注册，出生信息与排盘计算都在本地处理。
 
 ## Windows 版功能介绍
 
@@ -106,9 +130,9 @@
 
 ## 关于收费
 
-观象排盘当前版本免费提供给大家使用。
+Windows 0.8.1 免费提供，网页版标准排盘永久免费。
 
-未来，我会根据软件的发展情况及维护成本，考虑是否推出付费版本或增值功能。
+网页版高级排盘计划作为会员增值功能，具体方案尚未确定。
 
 感谢每一位愿意尝试使用观象排盘的朋友。
 

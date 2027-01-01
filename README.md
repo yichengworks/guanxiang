@@ -74,7 +74,7 @@
 ### 网页版 · 手机深色模式
 
 <p align="center">
-  <img src="assets/web-mobile.png" width="360" alt="标准排盘手机网页深色模式，暖棕色命盘标签、出生时间胶囊及神煞颜色图例">
+  <img src="assets/standard-mobile-dark.png" width="360" alt="标准排盘手机网页深色模式，暖棕色命盘标签、出生时间胶囊及神煞颜色图例">
 </p>
 
 ## Windows 0.8.1 更新

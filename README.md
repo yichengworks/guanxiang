@@ -1,9 +1,9 @@
-<p align="center"><img src="assets/logo.png" alt="观象排盘" width="92"></p>
+<p align="center"><img src="assets/logo-warm.png" alt="观象排盘" width="92"></p>
 <h1 align="center">观象排盘 · GuanXiang</h1>
 <p align="center"><strong>一款简洁、轻量、美观的八字排盘软件。</strong></p>
 <p align="center">由忆诚负责产品设计与命理规则校订，由GPT-6.3 Astra包揽技术工作。</p>
 <p align="center">
-  <a href="https://github.com/yichengworks/guanxiang/releases/latest"><img alt="最新正式版" src="https://img.shields.io/github/v/release/yichengworks/guanxiang?label=%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88&amp;color=ff8975&amp;labelColor=30343b"></a>
+  <a href="https://github.com/yichengworks/guanxiang/releases/latest"><img alt="最新正式版" src="https://img.shields.io/github/v/release/yichengworks/guanxiang?label=%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88&amp;color=b79684&amp;labelColor=30343b"></a>
   <a href="https://github.com/yichengworks/guanxiang/releases"><img alt="累计下载" src="https://img.shields.io/github/downloads/yichengworks/guanxiang/total?label=%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD&amp;color=56bcab&amp;labelColor=30343b"></a>
 </p>
 <p align="center"><code>网页版 · 电脑 / 手机</code>　<code>Windows x64 · 离线免安装</code></p>
